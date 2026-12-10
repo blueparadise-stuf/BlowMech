@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spares &amp; Services — Work In Progress | Blowmech and Allied Machineries</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" href="assets/images/logo/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinReverse { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes scanSweep {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(220%); }
+    }
+    .wip-gear-cw { transform-origin: center; animation: spinSlow 14s linear infinite; }
+    .wip-gear-ccw { transform-origin: center; animation: spinReverse 10s linear infinite; }
+    .wip-scan { animation: scanSweep 2.6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .wip-gear-cw, .wip-gear-ccw, .wip-scan { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-[#202124] text-white min-h-screen flex flex-col">
+
+  <!-- HEADER -->
+  <header id="site-header" data-hero-header="false" class="site-header header-solid fixed top-0 inset-x-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-3 shrink-0">
+          <div class="bg-white p-1.5 border border-zinc-200"><img src="assets/images/logo/logo-mark.png" alt="Blowmech Logo" class="h-8 w-auto object-contain" /></div>
+          <div class="leading-tight">
+            <span class="header-brand-text block text-sm sm:text-base font-extrabold tracking-tight uppercase">Blowmech</span>
+            <span class="header-brand-sub block text-[10px] font-semibold uppercase tracking-widest">And Allied Machineries</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-7" aria-label="Primary Navigation">
+          <a href="index.html" class="nav-link text-sm font-semibold tracking-wide transition-colors">Home</a>
+          <a href="about-us.html" class="nav-link text-sm font-semibold tracking-wide transition-colors">About Us</a>
+          <a href="pet-stretch-blow-molding-machine.html" class="nav-link inline-flex items-center gap-1.5 text-sm font-semibold tracking-wide transition-colors">
+            <span>Our Product</span>
+            <span class="text-[9px] font-bold uppercase tracking-wider px-1.5 py-0.5 bg-zinc-200 text-[#555]">WIP</span>
+          </a>
+          <a href="spare-services.html" aria-current="page" class="nav-link active inline-flex items-center gap-1.5 text-sm font-semibold tracking-wide transition-colors">
+            <span>Spares &amp; Services</span>
+            <span class="text-[9px] font-bold uppercase tracking-wider px-1.5 py-0.5 bg-[#C22324]/15 text-[#C22324] border border-[#C22324]/30">WIP</span>
+          </a>
+          <a href="contact-us.html" class="nav-link inline-flex items-center gap-1.5 text-sm font-semibold tracking-wide transition-colors">
+            <span>Contact Us</span>
+            <span class="text-[9px] font-bold uppercase tracking-wider px-1.5 py-0.5 bg-zinc-200 text-[#555]">WIP</span>
+          </a>
+        </nav>
+
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="assets/documents/blowmech-brochure-2026.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold uppercase tracking-wider border border-zinc-300 bg-white text-[#202124] hover:border-[#C22324] hover:text-[#C22324] transition-colors">
+            <i data-lucide="file-down" class="w-4 h-4 text-[#C22324]"></i><span>Brochure</span>
+          </a>
+          <button type="button" data-quote-trigger class="inline-flex items-center gap-2 bg-[#C22324] hover:bg-[#9E1B1C] text-white text-xs font-bold uppercase tracking-wider px-5 py-2.5 transition-colors">
+            <span>Request a Quote</span><i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <button type="button" id="mobile-menu-open" class="mobile-menu-btn lg:hidden inline-flex items-center justify-center p-2.5 border" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu-drawer">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-menu-backdrop" class="fixed inset-0 z-[70] bg-black/60 opacity-0 pointer-events-none transition-opacity duration-300 lg:hidden"></div>
+  <aside id="mobile-menu-drawer" class="fixed top-0 right-0 bottom-0 z-[80] w-80 max-w-full bg-[#202124] text-white translate-x-full transition-transform duration-300 flex flex-col justify-between p-6 lg:hidden" aria-label="Mobile Navigation">
+    <div>
+      <div class="flex items-center justify-between pb-5 border-b border-zinc-800">
+        <div class="flex items-center gap-2.5"><div class="bg-white p-1"><img src="assets/images/logo/logo-mark.png" alt="Blowmech" class="h-6 w-auto" /></div><span class="text-sm font-extrabold uppercase tracking-wider">Blowmech</span></div>
+        <button type="button" id="mobile-menu-close" class="p-2 text-zinc-400 hover:text-white" aria-label="Close menu"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <nav class="mt-6 space-y-1">
+        <a href="index.html" class="block px-3 py-3 text-sm font-semibold text-zinc-200 hover:bg-zinc-800">Home</a>
+        <a href="about-us.html" class="block px-3 py-3 text-sm font-semibold text-zinc-200 hover:bg-zinc-800">About Us</a>
+        <a href="pet-stretch-blow-molding-machine.html" class="flex items-center justify-between px-3 py-3 text-sm font-semibold text-zinc-400 hover:bg-zinc-800"><span>Our Product</span><span class="text-[10px] uppercase bg-zinc-700 px-1.5 py-0.5">WIP</span></a>
+        <a href="spare-services.html" class="flex items-center justify-between px-3 py-3 text-sm font-semibold bg-[#C22324]/15 text-white border-l-2 border-[#C22324]"><span>Spares &amp; Services</span><span class="text-[10px] uppercase bg-[#C22324] px-1.5 py-0.5">WIP</span></a>
+        <a href="contact-us.html" class="flex items-center justify-between px-3 py-3 text-sm font-semibold text-zinc-400 hover:bg-zinc-800"><span>Contact Us</span><span class="text-[10px] uppercase bg-zinc-700 px-1.5 py-0.5">WIP</span></a>
+      </nav>
+    </div>
+    <div class="space-y-3 pt-6 border-t border-zinc-800">
+      <button type="button" data-quote-trigger class="w-full bg-[#C22324] hover:bg-[#9E1B1C] text-white text-xs font-bold uppercase tracking-wider py-3 px-4">Request a Quote</button>
+      <a href="assets/documents/blowmech-brochure-2026.pdf" target="_blank" rel="noopener" class="block w-full text-center border border-zinc-700 text-zinc-200 text-xs font-semibold uppercase tracking-wider py-3 px-4">Download 2026 Brochure</a>
+    </div>
+  </aside>
+
+  <!-- ANIMATED WORK IN PROGRESS HERO -->
+  <main class="flex-1 pt-28 pb-16 flex items-center bg-engineering-grid-dark relative overflow-hidden">
+    <div class="absolute left-0 top-24 w-1.5 h-36 bg-[#C22324]"></div>
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+      <div class="bg-[#2A2B2F]/95 border border-zinc-700 p-8 sm:p-12 shadow-2xl relative overflow-hidden">
+        <div class="absolute top-0 inset-x-0 h-1 bg-zinc-800 overflow-hidden">
+          <div class="wip-scan h-full w-1/2 bg-gradient-to-r from-transparent via-[#C22324] to-transparent"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-4 flex items-center justify-center">
+            <div class="relative w-44 h-44 bg-[#202124] border border-zinc-700 flex items-center justify-center p-4">
+              <svg viewBox="0 0 160 160" class="w-full h-full" aria-hidden="true">
+                <g class="wip-gear-cw" style="transform-origin: 64px 72px;">
+                  <circle cx="64" cy="72" r="28" fill="none" stroke="#C22324" stroke-width="6" stroke-dasharray="10 6" />
+                  <circle cx="64" cy="72" r="18" fill="none" stroke="#ffffff" stroke-width="2" />
+                  <circle cx="64" cy="72" r="6" fill="#C22324" />
+                </g>
+                <g class="wip-gear-ccw" style="transform-origin: 112px 104px;">
+                  <circle cx="112" cy="104" r="20" fill="none" stroke="#9ca3af" stroke-width="5" stroke-dasharray="8 5" />
+                  <circle cx="112" cy="104" r="12" fill="none" stroke="#ffffff" stroke-width="1.5" />
+                  <circle cx="112" cy="104" r="4" fill="#ffffff" />
+                </g>
+              </svg>
+              <span class="absolute bottom-2 right-2.5 text-[9px] font-mono uppercase tracking-widest text-zinc-400">DEMO BUILD</span>
+            </div>
+          </div>
+
+          <div class="md:col-span-8 space-y-4">
+            <div class="gsap-hero-stagger inline-flex items-center gap-2 bg-[#202124] border border-zinc-700 px-3 py-1">
+              <span class="w-2 h-2 rounded-full bg-[#C22324] animate-pulse"></span>
+              <span class="text-[11px] font-bold uppercase tracking-widest text-zinc-200">Work In Progress &bull; Client Demo Preview</span>
+            </div>
+
+            <h1 class="gsap-hero-stagger text-2xl sm:text-4xl font-extrabold tracking-tight">
+              Spares &amp; Services Page is Currently Under Development
+            </h1>
+
+            <p class="gsap-hero-stagger text-sm text-zinc-300 leading-relaxed">
+              Our genuine spare parts catalogue, preventive maintenance plans, and after-sales support portal are staged for client approval. Please explore the live <strong>Home</strong> and <strong>About Us</strong> pages during this preview phase.
+            </p>
+
+            <div class="gsap-hero-stagger pt-1">
+              <div class="flex items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-400 mb-1.5">
+                <span>Section Status: Spares Inventory Verification</span>
+                <span class="text-[#C22324]">Awaiting Confirmation</span>
+              </div>
+              <div class="w-full h-2 bg-[#202124] border border-zinc-700 overflow-hidden relative">
+                <div class="h-full w-3/4 bg-[#C22324]"></div>
+                <div class="wip-scan absolute inset-y-0 w-1/3 bg-white/30"></div>
+              </div>
+            </div>
+
+            <div class="gsap-hero-stagger flex flex-wrap gap-3 pt-3">
+              <a href="index.html" class="inline-flex items-center gap-2 bg-[#C22324] hover:bg-[#9E1B1C] text-white text-xs font-bold uppercase tracking-wider px-5 py-3 transition-colors">
+                <i data-lucide="home" class="w-4 h-4"></i><span>Go to Home</span>
+              </a>
+              <a href="about-us.html" class="inline-flex items-center gap-2 border border-zinc-500 hover:border-white hover:bg-white hover:text-[#202124] text-white text-xs font-bold uppercase tracking-wider px-5 py-3 transition-colors">
+                <span>View About Us</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a href="tel:+917486860683" class="inline-flex items-center gap-2 border border-zinc-700 hover:border-zinc-400 text-zinc-200 text-xs font-semibold uppercase tracking-wider px-4 py-3 transition-colors">
+                <i data-lucide="phone" class="w-4 h-4 text-[#C22324]"></i><span>+91 74868 60683</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-[#18191B] text-zinc-400 py-6 border-t border-zinc-800 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>&copy; <span id="footer-year">2026</span> Blowmech and Allied Machineries &bull; Client Demo Mode (Home &amp; About Us Active)</p>
+      <div class="flex items-center gap-4">
+        <a href="tel:+917486860683" class="hover:text-white">+91 74868 60683</a>
+        <a href="mailto:purchase@blowmech.com" class="hover:text-white">purchase@blowmech.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="assets/js/forms.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+</html>

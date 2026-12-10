@@ -1,0 +1,220 @@
+/* ==========================================================================
+   BLOWMECH AND ALLIED MACHINERIES — Industrial Design System
+   Primary Brand Red sampled from official logo: #C22324 (accent #C9261A)
+   ========================================================================== */
+
+:root {
+  --bm-red: #C22324;
+  --bm-red-bright: #C9261A;
+  --bm-red-dark: #9E1B1C;
+  --bm-charcoal: #202124;
+  --bm-dark-grey: #343434;
+  --bm-light: #F5F5F5;
+  --bm-muted: #777777;
+  --bm-border: #E2E4E8;
+  --bm-white: #FFFFFF;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+  color: var(--bm-charcoal);
+  background-color: var(--bm-white);
+}
+
+body {
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6, .font-display {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Precision Industrial Grid Backdrop */
+.bg-engineering-grid {
+  background-image:
+    linear-gradient(to right, rgba(32, 33, 36, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(32, 33, 36, 0.045) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-engineering-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Header Transparent -> Solid White Transition */
+.site-header {
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
+}
+
+.site-header.header-transparent {
+  background-color: rgba(32, 33, 36, 0.72);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.site-header.header-solid {
+  background-color: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--bm-border);
+  box-shadow: 0 4px 24px -8px rgba(32, 33, 36, 0.10);
+}
+
+.site-header.header-transparent .nav-link {
+  color: rgba(255, 255, 255, 0.92);
+}
+.site-header.header-transparent .nav-link:hover,
+.site-header.header-transparent .nav-link.active {
+  color: #FFFFFF;
+}
+.site-header.header-transparent .header-brand-text {
+  color: #FFFFFF;
+}
+.site-header.header-transparent .header-brand-sub {
+  color: rgba(255, 255, 255, 0.68);
+}
+.site-header.header-transparent .mobile-menu-btn {
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.site-header.header-solid .nav-link {
+  color: var(--bm-charcoal);
+}
+.site-header.header-solid .nav-link:hover,
+.site-header.header-solid .nav-link.active {
+  color: var(--bm-red);
+}
+.site-header.header-solid .header-brand-text {
+  color: var(--bm-charcoal);
+}
+.site-header.header-solid .header-brand-sub {
+  color: var(--bm-muted);
+}
+.site-header.header-solid .mobile-menu-btn {
+  color: var(--bm-charcoal);
+  border-color: var(--bm-border);
+}
+
+/* Active Nav Underline Indicator */
+.nav-link {
+  position: relative;
+}
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 2px;
+  background-color: var(--bm-red);
+}
+
+/* Desktop Dropdown */
+.nav-dropdown-menu {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+}
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu,
+.nav-dropdown.open .nav-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Industrial Card Micro-interaction */
+.industrial-card {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+}
+.industrial-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(194, 35, 36, 0.38);
+  box-shadow: 0 16px 36px -14px rgba(32, 33, 36, 0.14);
+}
+
+/* Technical Table Sticky First Column on Mobile */
+.spec-table-wrap {
+  scrollbar-width: thin;
+  scrollbar-color: var(--bm-red) #e5e7eb;
+}
+.spec-table th,
+.spec-table td {
+  white-space: nowrap;
+}
+
+/* FAQ Accordion */
+.faq-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.28s ease;
+}
+.faq-item[data-open="true"] .faq-content {
+  grid-template-rows: 1fr;
+}
+.faq-content-inner {
+  overflow: hidden;
+}
+.faq-icon {
+  transition: transform 0.25s ease;
+}
+.faq-item[data-open="true"] .faq-icon {
+  transform: rotate(45deg);
+}
+
+/* Lightbox & Modal Transitions */
+.modal-backdrop {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+.modal-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Back to top visibility */
+.back-to-top {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+}
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print Styling for Spec Sheet */
+@media print {
+  header, footer, .no-print, #whatsapp-float, #back-to-top {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+}
