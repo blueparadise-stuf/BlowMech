@@ -3,32 +3,48 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact Us — Work In Progress | Blowmech and Allied Machineries</title>
-  <meta name="robots" content="noindex, nofollow" />
+  <title>Contact Us | Blowmech and Allied Machineries, Vasai East</title>
+  <meta name="description" content="Contact Blowmech and Allied Machineries in Vasai East, Maharashtra (+91 74868 60683, purchase@blowmech.com) for PET stretch blow molding machine enquiries, quotations, and spares." />
+  <link rel="canonical" href="https://www.blowmech.com/contact-us.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact Us | Blowmech and Allied Machineries" />
+  <meta property="og:description" content="Connect with Blowmech and Allied Machineries for PET bottle manufacturing machinery quotations, plant floor guidance, and after-sales support." />
+  <meta property="og:url" content="https://www.blowmech.com/contact-us.html" />
+  <meta property="og:image" content="https://www.blowmech.com/assets/images/factory/blowmech-facility-exterior.jpg" />
+
   <link rel="icon" href="assets/images/logo/favicon.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="assets/css/style.css" />
-  <style>
-    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    @keyframes spinReverse { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
-    @keyframes scanSweep {
-      0% { transform: translateX(-100%); }
-      100% { transform: translateX(220%); }
-    }
-    .wip-gear-cw { transform-origin: center; animation: spinSlow 14s linear infinite; }
-    .wip-gear-ccw { transform-origin: center; animation: spinReverse 10s linear infinite; }
-    .wip-scan { animation: scanSweep 2.6s ease-in-out infinite; }
-    @media (prefers-reduced-motion: reduce) {
-      .wip-gear-cw, .wip-gear-ccw, .wip-scan { animation: none !important; }
-    }
-  </style>
-</head>
-<body class="bg-[#202124] text-white min-h-screen flex flex-col">
 
-  <!-- HEADER -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- LocalBusiness Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Blowmech and Allied Machineries",
+    "url": "https://www.blowmech.com/contact-us.html",
+    "telephone": "+91-7486860683",
+    "email": "purchase@blowmech.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Gala No-3, Ground Floor, KT Emreld-1, Near Vinayak Hardware, Gorai Pada, Vasai East",
+      "addressLocality": "Vasai East, Dist. Palghar",
+      "addressRegion": "Maharashtra",
+      "postalCode": "401208",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+</head>
+<body class="bg-white text-[#202124]">
+
+  <!-- STICKY NAVIGATION -->
   <header id="site-header" data-hero-header="false" class="site-header header-solid fixed top-0 inset-x-0 z-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
@@ -43,18 +59,25 @@
         <nav class="hidden lg:flex items-center gap-7" aria-label="Primary Navigation">
           <a href="index.html" class="nav-link text-sm font-semibold tracking-wide transition-colors">Home</a>
           <a href="about-us.html" class="nav-link text-sm font-semibold tracking-wide transition-colors">About Us</a>
-          <a href="pet-stretch-blow-molding-machine.html" class="nav-link inline-flex items-center gap-1.5 text-sm font-semibold tracking-wide transition-colors">
-            <span>Our Product</span>
-            <span class="text-[9px] font-bold uppercase tracking-wider px-1.5 py-0.5 bg-zinc-200 text-[#555]">WIP</span>
-          </a>
-          <a href="spare-services.html" class="nav-link inline-flex items-center gap-1.5 text-sm font-semibold tracking-wide transition-colors">
-            <span>Spares &amp; Services</span>
-            <span class="text-[9px] font-bold uppercase tracking-wider px-1.5 py-0.5 bg-zinc-200 text-[#555]">WIP</span>
-          </a>
-          <a href="contact-us.html" aria-current="page" class="nav-link active inline-flex items-center gap-1.5 text-sm font-semibold tracking-wide transition-colors">
-            <span>Contact Us</span>
-            <span class="text-[9px] font-bold uppercase tracking-wider px-1.5 py-0.5 bg-[#C22324]/15 text-[#C22324] border border-[#C22324]/30">WIP</span>
-          </a>
+          <div class="relative nav-dropdown">
+            <a href="pet-stretch-blow-molding-machine.html" class="nav-link inline-flex items-center gap-1.5 text-sm font-semibold tracking-wide transition-colors py-2">
+              <span>Our Product</span>
+              <i data-lucide="chevron-down" class="w-4 h-4"></i>
+            </a>
+            <div class="nav-dropdown-menu absolute left-0 top-full w-72 bg-white border border-zinc-200 shadow-2xl p-2 z-50">
+              <a href="pet-stretch-blow-molding-machine.html" class="block px-3.5 py-2.5 hover:bg-[#F5F5F5] border-l-2 border-transparent hover:border-[#C22324] transition-colors">
+                <span class="block text-xs font-bold uppercase tracking-wider text-[#C22324]">All Electric Servo Series</span>
+                <span class="block text-xs text-[#555] mt-0.5">Full machine overview &amp; features</span>
+              </a>
+              <a href="pet-stretch-blow-molding-machine.html#models" class="block px-3.5 py-2 hover:bg-[#F5F5F5] text-xs font-semibold text-[#202124]">Model Configurations (BAM-2 / BAM-4)</a>
+              <a href="pet-stretch-blow-molding-machine.html#specifications" class="block px-3.5 py-2 hover:bg-[#F5F5F5] text-xs font-semibold text-[#202124]">Technical Specifications Table</a>
+              <a href="pet-stretch-blow-molding-machine.html#technology" class="block px-3.5 py-2 hover:bg-[#F5F5F5] text-xs font-semibold text-[#202124]">Core Subsystems &amp; Technology</a>
+              <a href="pet-stretch-blow-molding-machine.html#gallery" class="block px-3.5 py-2 hover:bg-[#F5F5F5] text-xs font-semibold text-[#202124]">Components &amp; Project Gallery</a>
+              <a href="pet-stretch-blow-molding-machine.html#applications" class="block px-3.5 py-2 hover:bg-[#F5F5F5] text-xs font-semibold text-[#202124]">PET Bottle Applications</a>
+            </div>
+          </div>
+          <a href="spare-services.html" class="nav-link text-sm font-semibold tracking-wide transition-colors">Spares &amp; Services</a>
+          <a href="contact-us.html" aria-current="page" class="nav-link active text-sm font-semibold tracking-wide transition-colors">Contact Us</a>
         </nav>
 
         <div class="hidden lg:flex items-center gap-3">
@@ -84,9 +107,9 @@
       <nav class="mt-6 space-y-1">
         <a href="index.html" class="block px-3 py-3 text-sm font-semibold text-zinc-200 hover:bg-zinc-800">Home</a>
         <a href="about-us.html" class="block px-3 py-3 text-sm font-semibold text-zinc-200 hover:bg-zinc-800">About Us</a>
-        <a href="pet-stretch-blow-molding-machine.html" class="flex items-center justify-between px-3 py-3 text-sm font-semibold text-zinc-400 hover:bg-zinc-800"><span>Our Product</span><span class="text-[10px] uppercase bg-zinc-700 px-1.5 py-0.5">WIP</span></a>
-        <a href="spare-services.html" class="flex items-center justify-between px-3 py-3 text-sm font-semibold text-zinc-400 hover:bg-zinc-800"><span>Spares &amp; Services</span><span class="text-[10px] uppercase bg-zinc-700 px-1.5 py-0.5">WIP</span></a>
-        <a href="contact-us.html" class="flex items-center justify-between px-3 py-3 text-sm font-semibold bg-[#C22324]/15 text-white border-l-2 border-[#C22324]"><span>Contact Us</span><span class="text-[10px] uppercase bg-[#C22324] px-1.5 py-0.5">WIP</span></a>
+        <a href="pet-stretch-blow-molding-machine.html" class="block px-3 py-3 text-sm font-semibold text-zinc-200 hover:bg-zinc-800">Our Product</a>
+        <a href="spare-services.html" class="block px-3 py-3 text-sm font-semibold text-zinc-200 hover:bg-zinc-800">Spares &amp; Services</a>
+        <a href="contact-us.html" class="block px-3 py-3 text-sm font-semibold bg-[#C22324]/15 text-white border-l-2 border-[#C22324]">Contact Us</a>
       </nav>
     </div>
     <div class="space-y-3 pt-6 border-t border-zinc-800">
@@ -95,88 +118,224 @@
     </div>
   </aside>
 
-  <!-- ANIMATED WORK IN PROGRESS HERO -->
-  <main class="flex-1 pt-28 pb-16 flex items-center bg-engineering-grid-dark relative overflow-hidden">
-    <div class="absolute left-0 top-24 w-1.5 h-36 bg-[#C22324]"></div>
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-      <div class="bg-[#2A2B2F]/95 border border-zinc-700 p-8 sm:p-12 shadow-2xl relative overflow-hidden">
-        <div class="absolute top-0 inset-x-0 h-1 bg-zinc-800 overflow-hidden">
-          <div class="wip-scan h-full w-1/2 bg-gradient-to-r from-transparent via-[#C22324] to-transparent"></div>
+  <!-- PAGE HERO -->
+  <section class="pt-28 pb-12 bg-[#202124] text-white bg-engineering-grid-dark border-b-4 border-[#C22324]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="text-xs text-zinc-400 mb-4 flex items-center gap-2" aria-label="Breadcrumb">
+        <a href="index.html" class="hover:text-white">Home</a><span>/</span><span class="text-white font-semibold">Contact Us</span>
+      </nav>
+      <span class="text-xs font-bold uppercase tracking-widest text-[#C22324]">Connect With Our Engineering Team</span>
+      <h1 class="text-3xl sm:text-5xl font-extrabold mt-2 tracking-tight">Contact Blowmech and Allied Machineries</h1>
+      <p class="text-sm sm:text-base text-zinc-300 mt-3 max-w-2xl">
+        Reach out for machine quotations, custom bottle engineering reviews, plant floor planning, or spare parts inquiries.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT DETAILS + GOOGLE MAP -->
+  <section class="py-16 bg-[#F5F5F5] border-b border-zinc-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Contact Cards -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="bg-white border border-zinc-200 p-6 border-l-4 border-l-[#C22324]">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-[#C22324]/10 flex items-center justify-center shrink-0">
+                <i data-lucide="map-pin" class="w-5 h-5 text-[#C22324]"></i>
+              </div>
+              <div>
+                <h2 class="text-sm font-bold uppercase tracking-wider text-[#202124]">Manufacturing Address</h2>
+                <p class="text-sm text-[#555555] mt-1 leading-relaxed">
+                  <strong>BLOWMECH AND ALLIED MACHINERIES</strong><br />
+                  Gala No-3, Ground Floor, KT Emreld-1, Near Vinayak Hardware, Gorai Pada, Vasai East, Dist. Palghar, Maharashtra – 401208, India.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white border border-zinc-200 p-6">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-[#C22324]/10 flex items-center justify-center shrink-0">
+                <i data-lucide="phone-call" class="w-5 h-5 text-[#C22324]"></i>
+              </div>
+              <div>
+                <h2 class="text-sm font-bold uppercase tracking-wider text-[#202124]">Phone &amp; WhatsApp</h2>
+                <a href="tel:+917486860683" class="block text-lg font-extrabold text-[#202124] hover:text-[#C22324] mt-1">+91 74868 60683</a>
+                <a href="https://wa.me/917486860683" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-3 bg-[#16A34A] hover:bg-[#15803D] text-white text-xs font-bold uppercase tracking-wider px-4 py-2 transition-colors">
+                  <i data-lucide="message-circle" class="w-4 h-4"></i><span>Message on WhatsApp</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white border border-zinc-200 p-6">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-[#C22324]/10 flex items-center justify-center shrink-0">
+                <i data-lucide="mail" class="w-5 h-5 text-[#C22324]"></i>
+              </div>
+              <div>
+                <h2 class="text-sm font-bold uppercase tracking-wider text-[#202124]">Email Addresses</h2>
+                <a href="mailto:purchase@blowmech.com" class="block text-base font-bold text-[#C22324] hover:underline mt-1">purchase@blowmech.com</a>
+                <p class="text-xs text-[#777777] mt-1.5">
+                  Earlier website contacts (pending consolidation):<br />
+                  <a href="mailto:sales@blowmech.com" class="hover:text-[#202124] underline">sales@blowmech.com</a> &bull;
+                  <a href="mailto:marketing@blowmech.com" class="hover:text-[#202124] underline">marketing@blowmech.com</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white border border-zinc-200 p-5 text-xs text-[#555555]">
+            <strong class="block text-[#202124] uppercase tracking-wider mb-1">Business Hours &amp; Social Profiles</strong>
+            Operating hours and official social media profile URLs are pending client confirmation and will be published once verified.
+          </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-          <div class="md:col-span-4 flex items-center justify-center">
-            <div class="relative w-44 h-44 bg-[#202124] border border-zinc-700 flex items-center justify-center p-4">
-              <svg viewBox="0 0 160 160" class="w-full h-full" aria-hidden="true">
-                <g class="wip-gear-cw" style="transform-origin: 64px 72px;">
-                  <circle cx="64" cy="72" r="28" fill="none" stroke="#C22324" stroke-width="6" stroke-dasharray="10 6" />
-                  <circle cx="64" cy="72" r="18" fill="none" stroke="#ffffff" stroke-width="2" />
-                  <circle cx="64" cy="72" r="6" fill="#C22324" />
-                </g>
-                <g class="wip-gear-ccw" style="transform-origin: 112px 104px;">
-                  <circle cx="112" cy="104" r="20" fill="none" stroke="#9ca3af" stroke-width="5" stroke-dasharray="8 5" />
-                  <circle cx="112" cy="104" r="12" fill="none" stroke="#ffffff" stroke-width="1.5" />
-                  <circle cx="112" cy="104" r="4" fill="#ffffff" />
-                </g>
-              </svg>
-              <span class="absolute bottom-2 right-2.5 text-[9px] font-mono uppercase tracking-widest text-zinc-400">DEMO BUILD</span>
-            </div>
-          </div>
-
-          <div class="md:col-span-8 space-y-4">
-            <div class="gsap-hero-stagger inline-flex items-center gap-2 bg-[#202124] border border-zinc-700 px-3 py-1">
-              <span class="w-2 h-2 rounded-full bg-[#C22324] animate-pulse"></span>
-              <span class="text-[11px] font-bold uppercase tracking-widest text-zinc-200">Work In Progress &bull; Client Demo Preview</span>
-            </div>
-
-            <h1 class="gsap-hero-stagger text-2xl sm:text-4xl font-extrabold tracking-tight">
-              Contact Us Page is Currently Under Development
-            </h1>
-
-            <p class="gsap-hero-stagger text-sm text-zinc-300 leading-relaxed">
-              The dedicated Contact page with embedded Google Map and full enquiry form is staged for client sign-off. Only <strong>Home</strong> and <strong>About Us</strong> are currently live in this demo preview.
-            </p>
-
-            <div class="gsap-hero-stagger pt-1">
-              <div class="flex items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-400 mb-1.5">
-                <span>Section Status: Finalizing Contact Routing</span>
-                <span class="text-[#C22324]">Awaiting Confirmation</span>
-              </div>
-              <div class="w-full h-2 bg-[#202124] border border-zinc-700 overflow-hidden relative">
-                <div class="h-full w-3/4 bg-[#C22324]"></div>
-                <div class="wip-scan absolute inset-y-0 w-1/3 bg-white/30"></div>
-              </div>
-            </div>
-
-            <div class="gsap-hero-stagger flex flex-wrap gap-3 pt-3">
-              <a href="index.html" class="inline-flex items-center gap-2 bg-[#C22324] hover:bg-[#9E1B1C] text-white text-xs font-bold uppercase tracking-wider px-5 py-3 transition-colors">
-                <i data-lucide="home" class="w-4 h-4"></i><span>Go to Home</span>
-              </a>
-              <a href="about-us.html" class="inline-flex items-center gap-2 border border-zinc-500 hover:border-white hover:bg-white hover:text-[#202124] text-white text-xs font-bold uppercase tracking-wider px-5 py-3 transition-colors">
-                <span>View About Us</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
-              </a>
-              <a href="https://wa.me/917486860683" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[#16A34A] hover:bg-[#15803D] text-white text-xs font-bold uppercase tracking-wider px-4 py-3 transition-colors">
-                <i data-lucide="message-circle" class="w-4 h-4"></i><span>WhatsApp</span>
-              </a>
-            </div>
-          </div>
+        <!-- Embedded Google Map -->
+        <div class="lg:col-span-7 bg-white border border-zinc-200 p-2 shadow-sm">
+          <iframe
+            title="Blowmech and Allied Machineries Location — KT Emerald, Vasai East"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d730.7667613778874!2d72.85091901018649!3d19.415345131774735!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7a9007db25771%3A0x25410c9530a12850!2sKT%20EMERALD!5e0!3m2!1sen!2sin!4v1766226873592!5m2!1sen!2sin"
+            class="w-full h-[420px] lg:h-full min-h-[420px] border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
         </div>
       </div>
     </div>
-  </main>
+  </section>
 
-  <footer class="bg-[#18191B] text-zinc-400 py-6 border-t border-zinc-800 text-xs">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3">
-      <p>&copy; <span id="footer-year">2026</span> Blowmech and Allied Machineries &bull; Client Demo Mode (Home &amp; About Us Active)</p>
-      <div class="flex items-center gap-4">
-        <a href="tel:+917486860683" class="hover:text-white">+91 74868 60683</a>
-        <a href="mailto:purchase@blowmech.com" class="hover:text-white">purchase@blowmech.com</a>
+  <!-- ENQUIRY FORM -->
+  <section class="py-16 lg:py-24 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#C22324]">Project &amp; Sales Enquiry</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-[#202124] mt-1">Send Us Your Requirements</h2>
+        <p class="text-sm text-[#555555] mt-2">
+          Complete the form below to prepare a structured technical enquiry for WhatsApp or email dispatch.
+        </p>
+      </div>
+
+      <div class="border border-zinc-200 shadow-lg p-6 sm:p-10 bg-white">
+        <form id="contact-enquiry-form" data-bm-form data-endpoint="" novalidate class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="c-name" class="block text-xs font-bold uppercase tracking-wider text-[#343434] mb-1.5">Full Name *</label>
+              <input id="c-name" type="text" name="full_name" required placeholder="Your full name" class="w-full border border-zinc-300 px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#C22324]" />
+            </div>
+            <div>
+              <label for="c-company" class="block text-xs font-bold uppercase tracking-wider text-[#343434] mb-1.5">Company Name *</label>
+              <input id="c-company" type="text" name="company_name" required placeholder="Your organisation name" class="w-full border border-zinc-300 px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#C22324]" />
+            </div>
+            <div>
+              <label for="c-email" class="block text-xs font-bold uppercase tracking-wider text-[#343434] mb-1.5">Email Address *</label>
+              <input id="c-email" type="email" name="email" required placeholder="name@company.com" class="w-full border border-zinc-300 px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#C22324]" />
+            </div>
+            <div>
+              <label for="c-phone" class="block text-xs font-bold uppercase tracking-wider text-[#343434] mb-1.5">Phone Number *</label>
+              <input id="c-phone" type="tel" name="phone" required placeholder="+91 XXXXX XXXXX" class="w-full border border-zinc-300 px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#C22324]" />
+            </div>
+            <div>
+              <label for="c-country" class="block text-xs font-bold uppercase tracking-wider text-[#343434] mb-1.5">Country *</label>
+              <input id="c-country" type="text" name="country" required placeholder="India / Country" class="w-full border border-zinc-300 px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#C22324]" />
+            </div>
+            <div>
+              <label for="c-product" class="block text-xs font-bold uppercase tracking-wider text-[#343434] mb-1.5">Product Interested In</label>
+              <select id="c-product" name="product_interested" class="w-full border border-zinc-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:border-[#C22324]">
+                <option value="Fully Automatic PET Stretch Blow Molding Machine — All Electric Servo Series">All Electric Servo Series (General)</option>
+                <option value="BAM-2/1000 — Single Axis Electric Servo">BAM-2/1000 — Single Axis Electric Servo</option>
+                <option value="BAM-4/1000 — Single Axis Electric Servo">BAM-4/1000 — Single Axis Electric Servo</option>
+                <option value="BAM-4/1000 — All Electric Servo">BAM-4/1000 — All Electric Servo</option>
+                <option value="Customized Machine / Wide-Mouth Container Solution">Customized Machine / Wide-Mouth Solution</option>
+                <option value="Spares & After-Sales Services">Spares &amp; After-Sales Services</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2">
+              <label for="c-capacity" class="block text-xs font-bold uppercase tracking-wider text-[#343434] mb-1.5">Required Production Capacity</label>
+              <input id="c-capacity" type="text" name="required_capacity" placeholder="e.g., 3,600 BPH / 5,400 BPH / 7,200 BPH @ 1 Litre" class="w-full border border-zinc-300 px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#C22324]" />
+            </div>
+          </div>
+
+          <div>
+            <label for="c-message" class="block text-xs font-bold uppercase tracking-wider text-[#343434] mb-1.5">Message / Project Requirements *</label>
+            <textarea id="c-message" name="message" required rows="4" placeholder="Share bottle volumes, neck dimensions, application, or any specific plant layout needs..." class="w-full border border-zinc-300 px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#C22324]"></textarea>
+          </div>
+
+          <div data-form-status></div>
+
+          <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+            <span class="text-xs text-[#777777]">Instant dispatch via WhatsApp (+91 74868 60683) or purchase@blowmech.com</span>
+            <button type="submit" class="bg-[#C22324] hover:bg-[#9E1B1C] text-white text-xs font-bold uppercase tracking-wider px-8 py-3.5 transition-colors">
+              Send Enquiry
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#202124] text-zinc-300 pt-14 pb-8 border-t border-zinc-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-zinc-800">
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-3 bg-white px-3 py-2">
+            <img src="assets/images/logo/logo-mark.png" alt="Blowmech Logo" class="h-8 w-auto" />
+            <div class="leading-tight"><span class="block text-xs font-extrabold uppercase text-[#202124]">Blowmech</span><span class="block text-[9px] font-bold uppercase tracking-wider text-[#777777]">And Allied Machineries</span></div>
+          </div>
+          <p class="text-xs text-zinc-400 leading-relaxed">Where Innovation Meets Excellence. Manufacturer of Fully Automatic PET Stretch Blow Molding Machines — All Electric Servo Series.</p>
+          <a href="assets/documents/blowmech-brochure-2026.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[#C22324] hover:bg-[#9E1B1C] text-white text-xs font-bold uppercase tracking-wider px-4 py-2.5 transition-colors">
+            <i data-lucide="file-down" class="w-4 h-4"></i><span>Download 2026 Brochure</span>
+          </a>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Navigation</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><a href="index.html" class="hover:text-white">Home</a></li>
+            <li><a href="about-us.html" class="hover:text-white">About Us &amp; Infrastructure</a></li>
+            <li><a href="pet-stretch-blow-molding-machine.html" class="hover:text-white">Our Product</a></li>
+            <li><a href="spare-services.html" class="hover:text-white">Spares &amp; Services</a></li>
+            <li><a href="contact-us.html" class="hover:text-white">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Product &amp; Services</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><a href="pet-stretch-blow-molding-machine.html#models" class="hover:text-white">BAM-2/1000 Single Axis Servo</a></li>
+            <li><a href="pet-stretch-blow-molding-machine.html#models" class="hover:text-white">BAM-4/1000 Single Axis Servo</a></li>
+            <li><a href="pet-stretch-blow-molding-machine.html#models" class="hover:text-white">BAM-4/1000 All Electric Servo</a></li>
+            <li><a href="pet-stretch-blow-molding-machine.html#specifications" class="hover:text-white">Technical Specifications</a></li>
+            <li><a href="spare-services.html" class="hover:text-white">Installation, Maintenance &amp; Spares</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Manufacturing Address</h4>
+          <ul class="space-y-3 text-xs text-zinc-400">
+            <li class="flex items-start gap-2.5"><i data-lucide="map-pin" class="w-4 h-4 text-[#C22324] shrink-0 mt-0.5"></i><span>Gala No-3, Ground Floor, KT Emreld-1, Near Vinayak Hardware, Gorai Pada, Vasai East, Dist. Palghar, Maharashtra – 401208, India.</span></li>
+            <li class="flex items-center gap-2.5"><i data-lucide="phone" class="w-4 h-4 text-[#C22324] shrink-0"></i><a href="tel:+917486860683" class="hover:text-white font-semibold">+91 74868 60683</a></li>
+            <li class="flex items-center gap-2.5"><i data-lucide="mail" class="w-4 h-4 text-[#C22324] shrink-0"></i><a href="mailto:purchase@blowmech.com" class="hover:text-white">purchase@blowmech.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+        <p>&copy; <span id="footer-year">2026</span> Blowmech and Allied Machineries. All Rights Reserved.</p>
+        <p>Vasai East, Maharashtra, India &bull; www.blowmech.com</p>
       </div>
     </div>
   </footer>
 
+  <a id="whatsapp-float" href="https://wa.me/917486860683" target="_blank" rel="noopener" class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 bg-[#16A34A] hover:bg-[#15803D] text-white text-xs font-bold uppercase tracking-wider px-4 py-3 shadow-xl transition-colors" aria-label="Chat on WhatsApp">
+    <i data-lucide="message-circle" class="w-4 h-4"></i><span class="hidden sm:inline">WhatsApp</span>
+  </a>
+  <button type="button" id="back-to-top" class="back-to-top fixed bottom-5 left-5 z-40 bg-[#202124] hover:bg-[#C22324] text-white p-3 border border-zinc-700 shadow-lg transition-colors" aria-label="Back to top">
+    <i data-lucide="arrow-up" class="w-4 h-4"></i>
+  </button>
+
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
   <script src="assets/js/forms.js"></script>
   <script src="assets/js/main.js"></script>
   <script src="assets/js/animations.js"></script>
