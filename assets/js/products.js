@@ -1,16 +1,92 @@
 /**
  * Blowmech and Allied Machineries — Product & Technical Specification Data
- * Structured as an extensible catalog array so additional machine series and
- * models can be added cleanly without altering page templates.
+ * Extensible catalog array supporting multiple machine families and brochure models.
  *
- * All specification values strictly follow the 2026 Company Brochure (Page 6)
- * and verified existing product documentation. Incomplete brochure entries are
- * explicitly flagged as "To be confirmed" rather than extrapolated.
+ * - All Electric Servo Series table values strictly follow the 2026 Brochure (Page 6).
+ * - Newly added machine offerings (Hand Feed Automatic, Semi Auto, 20 Ltr Semi Auto)
+ *   describe standard industrial architecture without fabricating unconfirmed Blowmech
+ *   numerical BPH/kW figures; specs are marked "Available on Engineering Request".
  */
 
 window.BLOWMECH_CATALOG = {
   seriesName: "Fully Automatic PET Stretch Blow Molding Machine — All Electric Servo Series",
   brochurePath: "assets/documents/blowmech-brochure-2026.pdf",
+
+  productRange: [
+    {
+      id: "all-electric-servo-series",
+      name: "Fully Automatic PET Stretch Blow Molding Machine",
+      subtitle: "All Electric Servo Series (BAM-2/1000 & BAM-4/1000)",
+      category: "Automatic",
+      badge: "Flagship Series",
+      image: "assets/images/machines/blowmech-all-electric-servo-cutout.png",
+      imageAlt: "Blowmech Fully Automatic PET Stretch Blow Molding Machine — All Electric Servo Series",
+      description:
+        "High-speed fully automatic PET stretch blow molding platform with automated preform hopper, electric servo stretching unit, Norgren blowing valve manifold, IR preform oven, and direct neck-up discharge into air conveyors.",
+      highlights: [
+        "2 & 4 cavity configurations (3,600 – 7,200 BPH @ 1 Ltr per brochure table)",
+        "200 – 1,500 ml bottle volume range (model dependent)",
+        "Electric servo stretching & high-pressure wedge-lock clamping",
+        "Air recovery system & optional Industry 4.0 Ready controller"
+      ],
+      specAction: { label: "View Brochure Specs", href: "pet-stretch-blow-molding-machine.html#specifications" }
+    },
+    {
+      id: "hand-feed-automatic",
+      name: "Hand Feed Automatic PET Stretch Blow Molding Machine",
+      subtitle: "Compact Automatic Clamping & Blowing with Manual Preform Loading",
+      category: "Automatic",
+      badge: "Hand-Feed Automatic",
+      image: "assets/images/machines/hand-feed-automatic-pet-blow-molding.png",
+      imageAlt: "Blowmech Hand Feed Automatic PET Stretch Blow Molding Machine",
+      description:
+        "Engineered for medium-scale bottling plants seeking automated PLC-controlled heating, indexing, clamping, stretching, and high-pressure blowing with lower capital investment—operators load preforms manually without requiring an automatic hopper/elevator.",
+      highlights: [
+        "Manual preform feeding with automated PLC heating, transfer & blowing cycle",
+        "Compact enclosed footprint with user-friendly HMI touchscreen console",
+        "Quick mold changeover ideal for water, juice, edible oil, pharma & cosmetics",
+        "Detailed cavity & BPH specs available on engineering request"
+      ],
+      specAction: { label: "Request Specifications", quoteModel: "Hand Feed Automatic PET Stretch Blow Molding Machine" }
+    },
+    {
+      id: "semi-auto-pet",
+      name: "Semi Auto PET Stretch Blow Molding Machine",
+      subtitle: "Two-Stage Preform Heating & Pneumatic/Hydro-Pneumatic Blowing",
+      category: "Semi-Automatic",
+      badge: "Semi-Automatic",
+      image: "assets/images/machines/semi-auto-pet-blow-molding.png",
+      imageAlt: "Blowmech Semi Auto PET Stretch Blow Molding Machine",
+      description:
+        "Versatile two-unit semi-automatic PET stretch blow molding system pairing an independent infrared conveyorized preform heater with a rigid vertical clamping and blowing station—built for flexible multi-shape bottle runs and startup-to-medium production floors.",
+      highlights: [
+        "Separate IR preform heating tunnel with chilled water neck protection",
+        "Manual & Auto cycle modes for easy testing, maintenance, and mold trials",
+        "Space-saving two-unit layout with intuitive digital HMI temperature controls",
+        "Detailed cavity & output specs available on engineering request"
+      ],
+      specAction: { label: "Request Specifications", quoteModel: "Semi Auto PET Stretch Blow Molding Machine" }
+    },
+    {
+      id: "20-ltr-semi-auto",
+      name: "20 Ltr Semi Auto PET Stretch Blow Molding Machine",
+      subtitle: "Heavy-Duty Large-Format Jar & Dispenser Blowing System",
+      category: "20 Ltr Jar",
+      badge: "20 Ltr Jar Series",
+      image: "assets/images/machines/20-ltr-semi-auto-pet-blow-molding.png",
+      imageAlt: "Blowmech 20 Ltr Semi Auto PET Stretch Blow Molding Machine",
+      description:
+        "Purpose-built heavy-duty semi-automatic stretch blow molding machine engineered for large-capacity 20-litre packaged drinking water jars and bulk containers, combining high-force clamping with deep-penetration dual-zone infrared preform heating.",
+      highlights: [
+        "Designed for large-volume 20-litre water jars and bulk PET containers",
+        "Heavy-duty long-stroke clamping & high-pressure blowing architecture",
+        "High-intensity IR preform oven with dual-hand safety mold close controls",
+        "Detailed utility & JPH specs available on engineering request"
+      ],
+      specAction: { label: "Request Specifications", quoteModel: "20 Ltr Semi Auto PET Stretch Blow Molding Machine" }
+    }
+  ],
+
   models: [
     {
       id: "bam-2-1000",
@@ -23,7 +99,7 @@ window.BLOWMECH_CATALOG = {
       connectedLoad: "22.5 kW",
       airConsumptionHP: "125 CFM @ 1 Ltr",
       chilledWater: "5 TR (8–12 °C)",
-      image: "assets/images/machines/all-electric-servo-main.jpg",
+      image: "assets/images/machines/machine-studio-view.jpg",
       imageAlt: "Blowmech BAM-2/1000 Single Axis Electric Servo PET Stretch Blow Molding Machine",
       summary:
         "Compact 2-cavity fully automatic PET stretch blow molding configuration engineered with electric servo stretching, 14 IR heaters, and low-footprint operation for medium-output bottling lines.",
@@ -45,7 +121,7 @@ window.BLOWMECH_CATALOG = {
       connectedLoad: "29.5 kW",
       airConsumptionHP: "187 CFM @ 1 Ltr",
       chilledWater: "6 TR (8–12 °C)",
-      image: "assets/images/machines/machine-angle-1.jpg",
+      image: "assets/images/machines/all-electric-servo-main.jpg",
       imageAlt: "Blowmech BAM-4/1000 Single Axis Electric Servo 4-Cavity PET Stretch Blow Molding Machine",
       summary:
         "High-efficiency 4-cavity single-axis electric servo machine supporting wider 110 mm cavity pitch and container volumes up to 1,500 ml for mineral water, beverages, and packaging lines.",
@@ -133,125 +209,78 @@ window.BLOWMECH_CATALOG = {
         { param: "Height (H)", unit: "mm", values: ["3660 (H)", "3660 (H)", "To be confirmed"] }
       ]
     }
-  ],
-
-  subsystems: [
-    {
-      title: "Electric Servo Stretching Unit",
-      badge: "Standard Feature",
-      icon: "cpu",
-      points: [
-        "Precise bottle centring and uniform wall-thickness formation",
-        "Stepless programmable stretching speed and stroke position",
-        "No mechanical adjustments required when switching bottle sizes",
-        "Smooth, silent, vibration-free operation with low maintenance"
-      ]
-    },
-    {
-      title: "High-Pressure Clamping Unit",
-      badge: "Standard Feature",
-      icon: "lock",
-      points: [
-        "Pneumatic / electric mold clamping configuration",
-        "High-pressure wedge locking and mold compensation system",
-        "Minimizes parting-line defects during high-pressure blowing",
-        "Designed for rapid cycle times and consistent locking force"
-      ]
-    },
-    {
-      title: "Air Recovery & Management System",
-      badge: "Energy Saver",
-      icon: "wind",
-      points: [
-        "Optimized high-pressure air recovery circuit",
-        "Sophisticated air management reduces overall compressor demand",
-        "Lowers compressed air consumption and operating power costs"
-      ]
-    },
-    {
-      title: "Norgren Valve Manifold for Blowing",
-      badge: "Pneumatic Precision",
-      icon: "gauge",
-      points: [
-        "Proven high-pressure seal technology in a compact, lightweight block",
-        "Higher flow rate with fast response time and cycle repeatability",
-        "Low coil power draw (2 W per brochure; 1 W in earlier website spec)",
-        "Reliable, maintenance-free valve operation"
-      ]
-    },
-    {
-      title: "Advanced IR Preform Heating Oven",
-      badge: "Thermal Control",
-      icon: "flame",
-      points: [
-        "Centralized heating control for uniform preform temperature profile",
-        "Separated pre-heater oven equipped with single & double coated IR lamps",
-        "Quick start-up and stable thermal conditioning across preform ranges"
-      ]
-    },
-    {
-      title: "Direct Bottle Discharge to Air Conveyor",
-      badge: "Neck-Up Transfer",
-      icon: "arrow-right-circle",
-      points: [
-        "Bottles are blown neck-up and discharged directly onto the air conveyor",
-        "Eliminates cumbersome bottle tilting or post-blow re-orientation",
-        "High-speed servo motor-controlled pick-and-place transfer unit"
-      ]
-    },
-    {
-      title: "Industry 4.0 Ready Controller",
-      badge: "Optional Feature",
-      icon: "activity",
-      optional: true,
-      points: [
-        "Optional cloud-connected controller for live production monitoring",
-        "Tracks machine uptime, downtime, alarms, and efficiency metrics",
-        "Daily, weekly, and monthly graphical dashboards on PC or smartphone"
-      ]
-    }
-  ],
-
-  applications: [
-    {
-      title: "Mineral Water",
-      image: "assets/images/applications/mineral-water.jpg",
-      desc: "High-clarity PET bottles for packaged drinking water lines ranging from 200 ml single-serve packs to 1 L and 1.5 L formats (subject to model neck and volume limits)."
-    },
-    {
-      title: "Soft Drinks & Carbonated Beverages",
-      image: "assets/images/applications/soft-drinks.jpg",
-      desc: "Pressure-resistant PET containers engineered with balanced biaxial stretching for carbonated soft drinks and soda packaging."
-    },
-    {
-      title: "Juices & Ready-to-Drink",
-      image: "assets/images/applications/juices.jpg",
-      desc: "Uniform wall distribution and crisp neck finish precision for fruit juices, nectar, and flavoured beverage containers."
-    },
-    {
-      title: "Milk & Dairy Packaging",
-      image: "assets/images/applications/milk-dairy.jpg",
-      desc: "Hygienic neck-up bottle handling suitable for dairy and flavoured milk PET bottle configurations."
-    },
-    {
-      title: "Pharmaceuticals",
-      image: "assets/images/applications/pharmaceuticals.jpg",
-      desc: "Repeatable, clean electric servo molding for pharmaceutical syrups, liquid formulations, and healthcare containers."
-    },
-    {
-      title: "Cosmetics & Personal Care",
-      image: "assets/images/applications/cosmetics.jpg",
-      desc: "Consistent surface clarity and aesthetic contour definition for cosmetic lotions, shampoos, and personal care bottles."
-    },
-    {
-      title: "Household & Wide-Mouth Packaging",
-      image: "assets/images/applications/households.jpg",
-      desc: "Custom-configured molds and wide-mouth options (available as customized machine builds) for household liquids and utility containers."
-    }
   ]
 };
 
 (function () {
+  let activeRangeFilter = "All";
+
+  function createRangeCard(item) {
+    const actionHtml = item.specAction.href
+      ? `<a href="${item.specAction.href}" class="flex-1 text-center border border-[#C22324] text-[#C22324] hover:bg-[#C22324] hover:text-white text-xs font-semibold uppercase tracking-wider px-4 py-2.5 transition-colors">${item.specAction.label}</a>`
+      : `<button type="button" data-quote-trigger data-quote-model="${item.specAction.quoteModel}" class="flex-1 text-center border border-[#C22324] text-[#C22324] hover:bg-[#C22324] hover:text-white text-xs font-semibold uppercase tracking-wider px-4 py-2.5 transition-colors">${item.specAction.label}</button>`;
+
+    return `
+      <article class="industrial-card bg-white border border-zinc-200 flex flex-col justify-between overflow-hidden group">
+        <div>
+          <div class="relative bg-[#F5F5F5] aspect-[16/10] overflow-hidden border-b border-zinc-200">
+            <img
+              src="${item.image}"
+              alt="${item.imageAlt}"
+              loading="lazy"
+              class="w-full h-full object-contain p-2 transition-transform duration-500 group-hover:scale-105"
+            />
+            <div class="absolute top-3 left-3 bg-white/95 text-[#2B303A] border border-zinc-200 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 shadow-sm">
+              ${item.category}
+            </div>
+            <div class="absolute bottom-3 right-3 bg-[#C22324] text-white text-[11px] font-bold px-3 py-1">
+              ${item.badge}
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="text-xs font-semibold uppercase tracking-widest text-[#C22324] mb-1">
+              ${item.subtitle}
+            </div>
+            <h3 class="text-xl font-bold text-[#2B303A] mb-2">${item.name}</h3>
+            <p class="text-sm text-[#555555] leading-relaxed mb-4">${item.description}</p>
+            <ul class="space-y-1.5 border-t border-zinc-100 pt-4 text-xs text-[#4B5563]">
+              ${item.highlights
+                .map(
+                  (h) => `
+                <li class="flex items-start gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#C22324] mt-1.5 shrink-0"></span>
+                  <span>${h}</span>
+                </li>`
+                )
+                .join("")}
+            </ul>
+          </div>
+        </div>
+        <div class="px-6 pb-6 pt-2 flex flex-wrap gap-2.5">
+          ${actionHtml}
+          <button
+            type="button"
+            data-quote-trigger
+            data-quote-model="${item.name}"
+            class="flex-1 text-center bg-[#C22324] hover:bg-[#9E1B1C] text-white text-xs font-semibold uppercase tracking-wider px-4 py-2.5 transition-colors"
+          >
+            Enquire Now
+          </button>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderProductRangeGrid() {
+    const container = document.getElementById("product-range-grid");
+    if (!container) return;
+    const items =
+      activeRangeFilter === "All"
+        ? window.BLOWMECH_CATALOG.productRange
+        : window.BLOWMECH_CATALOG.productRange.filter((p) => p.category === activeRangeFilter);
+    container.innerHTML = items.map(createRangeCard).join("");
+  }
+
   function createModelCard(model) {
     return `
       <article class="industrial-card bg-white border border-zinc-200 flex flex-col justify-between overflow-hidden group">
@@ -263,7 +292,7 @@ window.BLOWMECH_CATALOG = {
               loading="lazy"
               class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
             />
-            <div class="absolute top-3 left-3 bg-[#202124]/90 text-white text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1">
+            <div class="absolute top-3 left-3 bg-white/95 text-[#2B303A] border border-zinc-200 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 shadow-sm">
               ${model.cavities}
             </div>
             <div class="absolute bottom-3 right-3 bg-[#C22324] text-white text-xs font-bold px-3 py-1">
@@ -274,7 +303,7 @@ window.BLOWMECH_CATALOG = {
             <div class="text-xs font-semibold uppercase tracking-widest text-[#C22324] mb-1">
               ${model.variant}
             </div>
-            <h3 class="text-xl font-bold text-[#202124] mb-2">${model.name}</h3>
+            <h3 class="text-xl font-bold text-[#2B303A] mb-2">${model.name}</h3>
             <p class="text-sm text-[#555] leading-relaxed mb-4">${model.summary}</p>
             <ul class="space-y-1.5 border-t border-zinc-100 pt-4 text-xs text-[#343434]">
               ${model.highlights
@@ -292,7 +321,7 @@ window.BLOWMECH_CATALOG = {
         <div class="px-6 pb-6 pt-2 flex flex-wrap gap-2.5">
           <a
             href="pet-stretch-blow-molding-machine.html#specifications"
-            class="flex-1 text-center border border-[#202124] text-[#202124] hover:bg-[#202124] hover:text-white text-xs font-semibold uppercase tracking-wider px-4 py-2.5 transition-colors"
+            class="flex-1 text-center border border-[#C22324] text-[#C22324] hover:bg-[#C22324] hover:text-white text-xs font-semibold uppercase tracking-wider px-4 py-2.5 transition-colors"
           >
             View Specifications
           </a>
@@ -321,7 +350,7 @@ window.BLOWMECH_CATALOG = {
     let html = "";
     window.BLOWMECH_CATALOG.specGroups.forEach((group) => {
       html += `
-        <tr class="bg-[#202124] text-white">
+        <tr class="bg-[#EEF1F5] text-[#C22324] border-y border-zinc-300">
           <td colspan="5" class="px-4 py-2.5 text-xs font-bold uppercase tracking-widest">
             ${group.category}
           </td>
@@ -331,10 +360,10 @@ window.BLOWMECH_CATALOG = {
         const bgClass = idx % 2 === 0 ? "bg-white" : "bg-[#F9FAFB]";
         html += `
           <tr class="${bgClass} border-b border-zinc-200 hover:bg-red-50/40 transition-colors">
-            <td class="px-4 py-3 text-sm font-medium text-[#202124]">${row.param}</td>
+            <td class="px-4 py-3 text-sm font-medium text-[#2B303A]">${row.param}</td>
             <td class="px-4 py-3 text-xs font-semibold text-[#777777]">${row.unit}</td>
-            <td class="px-4 py-3 text-sm font-semibold text-[#202124] text-center">${row.values[0]}</td>
-            <td class="px-4 py-3 text-sm font-semibold text-[#202124] text-center">${row.values[1]}</td>
+            <td class="px-4 py-3 text-sm font-semibold text-[#2B303A] text-center">${row.values[0]}</td>
+            <td class="px-4 py-3 text-sm font-semibold text-[#2B303A] text-center">${row.values[1]}</td>
             <td class="px-4 py-3 text-sm font-semibold text-[#C22324] text-center">${row.values[2]}</td>
           </tr>
         `;
@@ -374,8 +403,23 @@ window.BLOWMECH_CATALOG = {
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    renderProductRangeGrid();
     renderFeaturedModels();
     renderSpecTable();
+
+    const rangeFilters = document.querySelectorAll("[data-range-filter]");
+    rangeFilters.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeRangeFilter = btn.getAttribute("data-range-filter");
+        rangeFilters.forEach((b) => {
+          b.classList.remove("bg-[#C22324]", "text-white", "border-[#C22324]");
+          b.classList.add("bg-white", "text-[#2B303A]", "border-zinc-300");
+        });
+        btn.classList.remove("bg-white", "text-[#2B303A]", "border-zinc-300");
+        btn.classList.add("bg-[#C22324]", "text-white", "border-[#C22324]");
+        renderProductRangeGrid();
+      });
+    });
 
     const csvBtn = document.getElementById("download-specs-csv");
     if (csvBtn) {

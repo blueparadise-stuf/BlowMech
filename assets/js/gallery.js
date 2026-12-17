@@ -10,6 +10,24 @@ window.BLOWMECH_GALLERY_ITEMS = [
     caption: "All Electric Servo Series main assembly with integrated preform elevator and operator HMI console."
   },
   {
+    src: "assets/images/machines/hand-feed-automatic-pet-blow-molding.png",
+    title: "Hand Feed Automatic PET Stretch Blow Molding Machine",
+    category: "Machines",
+    caption: "Compact enclosed automatic clamping & blowing machine with manual preform loading and HMI console."
+  },
+  {
+    src: "assets/images/machines/semi-auto-pet-blow-molding.png",
+    title: "Semi Auto PET Stretch Blow Molding Machine",
+    category: "Machines",
+    caption: "Two-unit semi-automatic stretch blow molding station paired with an independent IR preform heating tunnel."
+  },
+  {
+    src: "assets/images/machines/20-ltr-semi-auto-pet-blow-molding.png",
+    title: "20 Ltr Semi Auto PET Stretch Blow Molding Machine",
+    category: "Machines",
+    caption: "Heavy-duty large-format semi-automatic blow molding machine engineered for 20-litre PET water jars."
+  },
+  {
     src: "assets/images/machines/machine-front-hopper.jpg",
     title: "Machine & Preform Hopper Lineup",
     category: "Machines",
@@ -148,12 +166,12 @@ window.BLOWMECH_GALLERY_ITEMS = [
             loading="lazy"
             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
           />
-          <div class="absolute inset-0 bg-[#202124]/0 group-hover:bg-[#202124]/35 transition-colors flex items-center justify-center">
-            <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-white text-[#202124] px-3 py-1.5 text-xs font-semibold uppercase tracking-wider shadow">
+          <div class="absolute inset-0 bg-white/0 group-hover:bg-white/25 transition-colors flex items-center justify-center">
+            <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-white text-[#2B303A] border border-zinc-200 px-3 py-1.5 text-xs font-semibold uppercase tracking-wider shadow-md">
               View Full Size
             </span>
           </div>
-          <span class="absolute top-2.5 left-2.5 bg-[#202124]/85 text-white text-[10px] font-bold uppercase tracking-widest px-2 py-0.5">
+          <span class="absolute top-2.5 left-2.5 bg-white/95 text-[#2B303A] border border-zinc-200 text-[10px] font-bold uppercase tracking-widest px-2 py-0.5 shadow-sm">
             ${item.category}
           </span>
         </div>
@@ -180,32 +198,32 @@ window.BLOWMECH_GALLERY_ITEMS = [
     modal = document.createElement("div");
     modal.id = "bm-lightbox";
     modal.className =
-      "modal-backdrop fixed inset-0 z-[100] bg-[#111214]/92 backdrop-blur-sm flex items-center justify-center p-4 md:p-8";
+      "modal-backdrop fixed inset-0 z-[100] bg-slate-900/55 backdrop-blur-sm flex items-center justify-center p-4 md:p-8";
     modal.setAttribute("role", "dialog");
     modal.setAttribute("aria-modal", "true");
     modal.setAttribute("aria-label", "Image preview");
     modal.innerHTML = `
-      <div class="relative max-w-5xl w-full bg-[#202124] border border-zinc-700 shadow-2xl overflow-hidden">
-        <div class="flex items-center justify-between px-4 py-3 border-b border-zinc-800 bg-[#18191B]">
+      <div class="relative max-w-5xl w-full bg-white border border-zinc-200 shadow-2xl overflow-hidden">
+        <div class="flex items-center justify-between px-4 py-3 border-b border-zinc-200 bg-[#F5F5F5]">
           <div>
             <span id="lb-category" class="text-[10px] font-bold uppercase tracking-widest text-[#C22324] block"></span>
-            <h3 id="lb-title" class="text-sm md:text-base font-bold text-white"></h3>
+            <h3 id="lb-title" class="text-sm md:text-base font-bold text-[#2B303A]"></h3>
           </div>
           <button
             type="button"
             id="lb-close"
-            class="text-zinc-300 hover:text-white p-2 border border-zinc-700 hover:border-zinc-500 transition-colors"
+            class="text-[#555] hover:text-[#C22324] p-2 border border-zinc-300 bg-white transition-colors"
             aria-label="Close image preview"
           >
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
           </button>
         </div>
-        <div class="relative bg-black flex items-center justify-center max-h-[72vh] overflow-auto">
+        <div class="relative bg-[#F8F9FB] flex items-center justify-center max-h-[72vh] overflow-auto">
           <img id="lb-img" src="" alt="" class="max-h-[72vh] w-auto object-contain mx-auto" />
           <button
             type="button"
             id="lb-prev"
-            class="absolute left-3 top-1/2 -translate-y-1/2 bg-[#202124]/85 hover:bg-[#C22324] text-white p-2.5 border border-zinc-600 transition-colors"
+            class="absolute left-3 top-1/2 -translate-y-1/2 bg-white/95 hover:bg-[#C22324] text-[#2B303A] hover:text-white p-2.5 border border-zinc-300 shadow-md transition-colors"
             aria-label="Previous image"
           >
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
@@ -213,15 +231,15 @@ window.BLOWMECH_GALLERY_ITEMS = [
           <button
             type="button"
             id="lb-next"
-            class="absolute right-3 top-1/2 -translate-y-1/2 bg-[#202124]/85 hover:bg-[#C22324] text-white p-2.5 border border-zinc-600 transition-colors"
+            class="absolute right-3 top-1/2 -translate-y-1/2 bg-white/95 hover:bg-[#C22324] text-[#2B303A] hover:text-white p-2.5 border border-zinc-300 shadow-md transition-colors"
             aria-label="Next image"
           >
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
           </button>
         </div>
-        <div class="px-4 py-3 bg-[#18191B] border-t border-zinc-800 flex items-center justify-between gap-4">
-          <p id="lb-caption" class="text-xs text-zinc-300"></p>
-          <span id="lb-counter" class="text-xs font-mono text-zinc-400 shrink-0"></span>
+        <div class="px-4 py-3 bg-[#F5F5F5] border-t border-zinc-200 flex items-center justify-between gap-4">
+          <p id="lb-caption" class="text-xs text-[#555555]"></p>
+          <span id="lb-counter" class="text-xs font-mono text-[#777777] shrink-0"></span>
         </div>
       </div>
     `;

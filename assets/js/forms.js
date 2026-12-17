@@ -131,7 +131,7 @@
               <p>Send your validated enquiry directly via WhatsApp or Email:</p>
               <div class="flex flex-wrap gap-2 pt-1">
                 <a href="${waUrl}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 bg-[#25D366] text-white px-3.5 py-2 font-semibold">Send via WhatsApp</a>
-                <a href="${mailtoUrl}" class="inline-flex items-center gap-1.5 bg-[#202124] text-white px-3.5 py-2 font-semibold">Open Email Draft</a>
+                <a href="${mailtoUrl}" class="inline-flex items-center gap-1.5 bg-[#C22324] hover:bg-[#9E1B1C] text-white px-3.5 py-2 font-semibold">Open Email Draft</a>
               </div>
             </div>
           `;
@@ -190,18 +190,18 @@
     modal = document.createElement("div");
     modal.id = "bm-quote-modal";
     modal.className =
-      "modal-backdrop fixed inset-0 z-[95] bg-[#111214]/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto";
+      "modal-backdrop fixed inset-0 z-[95] bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto";
     modal.setAttribute("role", "dialog");
     modal.setAttribute("aria-modal", "true");
     modal.setAttribute("aria-labelledby", "quote-modal-title");
     modal.innerHTML = `
       <div class="relative w-full max-w-xl bg-white border border-zinc-200 shadow-2xl my-8">
-        <div class="bg-[#202124] text-white px-6 py-4 flex items-center justify-between border-b-2 border-[#C22324]">
+        <div class="bg-[#F5F5F5] text-[#2B303A] px-6 py-4 flex items-center justify-between border-b-4 border-[#C22324]">
           <div>
             <span class="text-[10px] font-bold uppercase tracking-widest text-[#C22324] block">Blowmech and Allied Machineries</span>
             <h3 id="quote-modal-title" class="text-lg font-bold">Request a Machine Quotation</h3>
           </div>
-          <button type="button" id="quote-modal-close" class="text-zinc-300 hover:text-white p-1.5" aria-label="Close quote modal">
+          <button type="button" id="quote-modal-close" class="text-[#555] hover:text-[#C22324] p-1.5" aria-label="Close quote modal">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
           </button>
         </div>
@@ -230,6 +230,9 @@
                 <option value="BAM-2/1000 — Single Axis Electric Servo">BAM-2/1000 — Single Axis Electric Servo (3,600 BPH)</option>
                 <option value="BAM-4/1000 — Single Axis Electric Servo">BAM-4/1000 — Single Axis Electric Servo (5,400 BPH)</option>
                 <option value="BAM-4/1000 — All Electric Servo">BAM-4/1000 — All Electric Servo (7,200 BPH)</option>
+                <option value="Hand Feed Automatic PET Stretch Blow Molding Machine">Hand Feed Automatic PET Stretch Blow Molding Machine</option>
+                <option value="Semi Auto PET Stretch Blow Molding Machine">Semi Auto PET Stretch Blow Molding Machine</option>
+                <option value="20 Ltr Semi Auto PET Stretch Blow Molding Machine">20 Ltr Semi Auto PET Stretch Blow Molding Machine</option>
                 <option value="Customized Machine / Wide-Mouth Solution">Customized Machine / Wide-Mouth Solution</option>
                 <option value="Genuine Spare Parts & Maintenance">Genuine Spare Parts & Maintenance</option>
               </select>
