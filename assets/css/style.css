@@ -157,15 +157,24 @@ h1, h2, h3, h4, h5, h6, .font-display {
 .faq-content {
   display: grid;
   grid-template-rows: 0fr;
-  transition: grid-template-rows 0.28s ease;
+  overflow: hidden;
+  visibility: hidden;
+  transition: grid-template-rows 0.28s ease, visibility 0.28s ease;
 }
 .faq-item[data-open="true"] .faq-content {
   grid-template-rows: 1fr;
+  visibility: visible;
 }
 .faq-content-inner {
+  min-height: 0;
   overflow: hidden;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
 }
 .faq-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   transition: transform 0.25s ease;
 }
 .faq-item[data-open="true"] .faq-icon {
