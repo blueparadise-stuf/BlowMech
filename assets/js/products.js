@@ -44,7 +44,7 @@ window.BLOWMECH_CATALOG = {
       highlights: [
         "Manual preform feeding with automated PLC heating, transfer & blowing cycle",
         "Compact enclosed footprint with user-friendly HMI touchscreen console",
-        "Quick mold changeover ideal for water, juice, edible oil, pharma & cosmetics",
+        "Quick mold changeover ideal for water, soft drinks, juice, dairy & household bottles",
         "Detailed cavity & BPH specs available on engineering request"
       ],
       specAction: { label: "Request Specifications", quoteModel: "Hand Feed Automatic PET Stretch Blow Molding Machine" }
