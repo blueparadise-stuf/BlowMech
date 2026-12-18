@@ -223,7 +223,7 @@ window.BLOWMECH_CATALOG = {
     return `
       <article class="industrial-card bg-white border border-zinc-200 flex flex-col justify-between overflow-hidden group">
         <div>
-          <div class="relative bg-[#F5F5F5] aspect-[16/10] overflow-hidden border-b border-zinc-200">
+          <div class="relative bg-white aspect-[16/10] overflow-hidden border-b border-zinc-200">
             <img
               src="${item.image}"
               alt="${item.imageAlt}"

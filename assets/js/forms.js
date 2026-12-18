@@ -8,12 +8,12 @@
  * - On pure static hosting without a configured backend (`data-endpoint=""`),
  *   after validating inputs, this script builds a ready-to-send payload and offers
  *   one-click dispatch via WhatsApp (+91 7486860683) or the user's Email client
- *   (purchase@blowmech.com), plus clipboard copy.
+ *   (sales@blowmech.com), plus clipboard copy.
  */
 
 (function () {
   const WHATSAPP_NUMBER = "917486860683";
-  const PRIMARY_EMAIL = "purchase@blowmech.com";
+  const PRIMARY_EMAIL = "sales@blowmech.com";
 
   function validateField(input) {
     const val = (input.value || "").trim();
